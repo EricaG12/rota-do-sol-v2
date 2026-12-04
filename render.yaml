@@ -1,26 +1,57 @@
-# Configuração preparada; não cria recursos até ser aplicada no Render.
+
+# Configuração de hospedagem do Rota do Sol V2.
+# Credenciais devem ser configuradas no painel do Render.
+
 services:
   - type: web
-    name: rota-do-sol
+    name: rota-do-sol-v2
     runtime: python
     plan: free
+
     buildCommand: pip install -r backend/requirements.txt
-    startCommand: python -m alembic upgrade head && python -m backend.scripts.bootstrap && python -m uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+
+    startCommand: >-
+      python -m alembic upgrade head &&
+      python -m backend.scripts.bootstrap &&
+      python -m uvicorn backend.app.main:app
+      --host 0.0.0.0
+      --port $PORT
+
     healthCheckPath: /api/health/ready
+
     envVars:
       - key: PYTHON_VERSION
-        value: 3.12.8
+        value: "3.12.10"
+
+      - key: APP_ENV
+        value: production
+
+      - key: AUTH_PROVIDER
+        value: local
+
       - key: DATABASE_URL
         sync: false
-      - key: SUPABASE_URL
-        sync: false
-      - key: SUPABASE_PUBLISHABLE_KEY
-        sync: false
+
       - key: APP_URL
         sync: false
-      - key: SUPABASE_AUDIENCE
-        value: authenticated
-      - key: TERMS_VERSION
-        value: 2026-11-draft
-      - key: LEGAL_READY
-        value: "false"
+
+      - key: AUTH_ENABLED
+        value: "0"
+
+      - key: REGISTRATION_ENABLED
+        value: "0"
+
+      - key: PRIVACY_READY
+        value: "0"
+
+      - key: PRIVACY_CONTROLLER
+        sync: false
+
+      - key: PRIVACY_CONTACT
+        value: tur.rotadosol@gmail.com
+
+      - key: SITES_DEV_PREVIEW
+        value: "0"
+
+      - key: PYTHONUNBUFFERED
+        value: "1"
