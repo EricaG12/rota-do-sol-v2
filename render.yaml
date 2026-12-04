@@ -1,0 +1,26 @@
+# Configuração preparada; não cria recursos até ser aplicada no Render.
+services:
+  - type: web
+    name: rota-do-sol
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: python -m alembic upgrade head && python -m backend.scripts.bootstrap && python -m uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health/ready
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: DATABASE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: APP_URL
+        sync: false
+      - key: SUPABASE_AUDIENCE
+        value: authenticated
+      - key: TERMS_VERSION
+        value: 2026-11-draft
+      - key: LEGAL_READY
+        value: "false"

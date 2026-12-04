@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# Variaveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Bancos de dados e backups
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+*.dump
+backups/
+
+# Arquivos temporarios
+*.log
+*.tmp
+*.swp
+
+# Node.js
+node_modules/
+
+# Ambiente de desenvolvimento
+.vscode/
+.idea/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Ambiente Sites e Cloudflare
+.wrangler/
+.sites-dev.json
+.sites-runtime/
+
+# Artefatos gerados
+dist/client/
+dist/server/
+# Infraestrutura anterior
+sites-compat/
+package.json
+package-lock.json

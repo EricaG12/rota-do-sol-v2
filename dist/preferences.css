@@ -1,0 +1,48 @@
+/* Cabeçalho persistente e controles compactos. */
+body>header{position:sticky;top:0;z-index:20;box-shadow:0 2px 12px #193e3e12;gap:20px}
+body>header .brand-logo{flex:0 0 225px;justify-content:flex-start}
+body>header .brand-logo img{width:225px;height:82px;object-fit:contain}
+body>header nav{gap:20px}.header-controls{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.language-switch{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.language-switch button,.theme-toggle{background:transparent;color:var(--ink);border:0;min-width:42px;min-height:44px;font-size:13px;font-weight:700}
+.language-switch button[aria-pressed=true]{background:var(--teal);color:#fff}.theme-toggle{border:1px solid var(--line);border-radius:9px;font-size:23px}
+.header-controls :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+html{scroll-padding-top:110px;color-scheme:light}html[data-theme=dark]{color-scheme:dark;--ink:#e3efeb;--teal:#7dd3bf;--paper:#101c20;--line:#35494d;--orange:#f3b075}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] p,html[data-theme=dark] .meta,html[data-theme=dark] .results-head{color:#b9ccc6}
+html[data-theme=dark] :is(.card,.portal-card,.searchbar,dialog,.admin-row,.photo-button){background:#192a2f;color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] :is(input,select,textarea){background:#14252a;color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] :is(.primary,.filter.active){background:#287b6b;color:#fff;border-color:#398d7d}
+html[data-theme=dark] .outline{color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] :is(.notice,.trip-planner,.support,.about,.date-chip,.status-chip){background:#21373b;color:#d4e7e0}
+html[data-theme=dark] :is(#foodDialog,#religiousDialog,#cityEventsDialog,#surfDialog){background:#142329;color:var(--ink)}
+html[data-theme=dark] :is(.food-heading,.religious-heading,.city-events-heading,.surf-heading){background:#142329!important;border-color:var(--line)!important}
+html[data-theme=dark] :is(.food-place,.religious-place,.city-event,.surf-metric,.surf-tides,.surf-secondary,.surf-hourly){background:#1c3035!important;border-color:var(--line)!important;color:var(--ink)!important}
+html[data-theme=dark] :is(.food-directory,.food-route,.religious-route,.food-photo-pending,.religious-photo-pending){background:#213c3f!important;color:var(--ink)!important}
+html[data-theme=dark] :is(.food-region,.food-specialty,.food-credit,.food-footnote,.religious-region,.religious-credit,.religious-footnote,.city-event-note,.city-event-credit,.city-events-footnote){color:#b5cec5!important}
+html[data-theme=dark] :is(.food-close,.religious-close,.city-events-close,.surf-close){background:#284047!important;color:#fff!important;border-color:var(--line)!important}
+html[data-theme=dark] :is(#foodDialog,#religiousDialog,#cityEventsDialog,#surfDialog) :is(select,summary){color:#d9eee6!important;background-color:transparent}
+html[data-theme=dark] .hero-content{color:#193e3e}html[data-theme=dark] .hero-content p{color:#375d56}html[data-theme=dark] h1 em{color:#176b66}
+@media(max-width:1200px){body>header{padding:0 3%;gap:12px}body>header nav{gap:12px;font-size:12px}body>header .brand-logo{flex-basis:190px}body>header .brand-logo img{width:190px}.header-controls #manage{padding:12px;font-size:11px}}
+@media(max-width:1000px){body>header nav{display:none}.mobile-links{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;padding:12px}.header-controls #manage{font-size:11px;padding:10px}}
+@media(max-width:640px){body>header{height:auto;min-height:84px;flex-wrap:wrap;padding:5px 14px;gap:4px 10px}body>header .brand-logo{flex:1 1 140px}body>header .brand-logo img{width:170px;max-width:100%;height:70px}.header-controls{gap:6px}.header-controls #manage{display:none}.language-switch button{min-width:36px}.theme-toggle{min-width:40px}.mobile-links{font-size:12px;gap:14px}html{scroll-padding-top:100px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:640px){.header-controls #manage{display:inline-flex;max-width:92px;padding:8px;font-size:10px;line-height:1.3;min-height:44px}.header-controls{flex-wrap:wrap}body>header .brand-logo img{width:150px}}
+html[data-theme=dark] :is(.routes-section,.mobile-links){background:#182e32}
+html[data-theme=dark] :is(.surf-metric>span,.surf-metric small,.surf-tides small,#surfStatus,#surfPhotoCaption,.filter){color:#bed4ca}
+html[data-theme=dark] .hero-photo :is(.hero-content,.hero-bottom){color:#fff}html[data-theme=dark] .hero-photo .hero-content p{color:#ebf1e8}html[data-theme=dark] .hero-photo h1 em{color:#f5ce93}
+@media(max-width:640px){body>header .brand-logo{flex:1 1 100px;min-width:0}.header-controls{flex-wrap:nowrap}.header-controls #manage{width:38px;min-width:38px;max-width:38px;padding:6px;font-size:0}.header-controls #manage:after{content:'⚙';font-size:20px}}
+
+/* Tipografia do cabeçalho aprovada: menu com mais presença e legibilidade. */
+body>header nav,.mobile-links,.header-controls{font-family:'Outfit','DM Sans',Arial,sans-serif}
+body>header nav{font-size:17px;font-weight:600;letter-spacing:.15px;gap:26px}
+body>header nav a{display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+.header-controls .language-switch button{font-family:inherit;font-size:15px;font-weight:600}
+.header-controls #manage{font-family:inherit;font-size:15px;font-weight:600}
+.mobile-links{font-size:15px;font-weight:600;letter-spacing:.1px;gap:22px}
+.mobile-links a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:1200px){body>header nav{gap:20px}.header-controls #manage{font-size:14px}}
+@media(max-width:1100px){body>header nav{display:none}.mobile-links{display:flex;justify-content:center;flex-wrap:wrap}}
+@media(max-width:640px){.mobile-links{font-size:15px;gap:6px 20px;padding:8px 16px}.header-controls #manage{font-size:0}}
+
+@media(max-width:640px){body>header #accountLink{font-size:11px;padding:8px;max-width:74px;line-height:1.2}.header-controls{gap:4px}body>header{flex-wrap:wrap}.header-controls{flex-wrap:wrap}}

@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "categories": {
+    "restaurant": "Gastronomia",
+    "lodging": "Hospedagem",
+    "attraction": "Atrativo",
+    "service": "Serviço turístico"
+  },
+  "states": [
+    "draft",
+    "pending",
+    "approved",
+    "rejected",
+    "needs_changes",
+    "archived"
+  ],
+  "max_images": 8,
+  "max_image_bytes": 5242880,
+  "max_image_dimension": 4096,
+  "max_establishments": 20,
+  "fields": {
+    "name": {
+      "min": 2,
+      "max": 120
+    },
+    "region": {
+      "min": 2,
+      "max": 80
+    },
+    "description": {
+      "min": 30,
+      "max": 2000
+    },
+    "address": {
+      "min": 8,
+      "max": 240
+    },
+    "phone": {
+      "max": 30
+    },
+    "website": {
+      "max": 500
+    }
+  },
+  "editable": [
+    "name",
+    "category",
+    "region",
+    "description",
+    "address",
+    "phone",
+    "website"
+  ],
+  "public_fields": [
+    "id",
+    "name",
+    "category",
+    "region",
+    "description",
+    "address",
+    "phone",
+    "website",
+    "images"
+  ],
+  "routes": [
+    "/api/merchant/establishments",
+    "/api/moderation/establishments",
+    "/api/establishments",
+    "/api/media/{image_id}"
+  ]
+}

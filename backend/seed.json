@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Praias de Saquarema",
+    "category": "Praias",
+    "district": "Itaúna",
+    "description": "De Itaúna a novos horizontes: conheça as praias de Saquarema e escolha sua próxima parada.",
+    "address": "Saquarema — RJ",
+    "status": "published"
+  },
+  {
+    "id": 2,
+    "name": "Turismo Religioso",
+    "category": "Atrativos",
+    "district": "Toda a cidade",
+    "description": "Conheça igrejas, capelas e a gruta que fazem parte da história e da devoção de Saquarema.",
+    "address": "Saquarema — RJ",
+    "status": "published"
+  },
+  {
+    "id": 3,
+    "name": "Gastronomia em Saquarema",
+    "category": "Gastronomia",
+    "district": "Toda a cidade",
+    "description": "Sabores da praia ao interior: conheça oito restaurantes e explore a gastronomia de Saquarema.",
+    "address": "Saquarema — RJ",
+    "status": "published"
+  },
+  {
+    "id": 4,
+    "name": "Área do Surfista",
+    "category": "Surfe",
+    "district": "Litoral",
+    "description": "Fotos e previsões de ondas, vento, maré e tempo para planejar sua sessão.",
+    "address": "Litoral de Saquarema — RJ",
+    "status": "published"
+  },
+  {
+    "id": 5,
+    "name": "Onde ficar em Saquarema",
+    "category": "Hospedagem",
+    "district": "Toda a cidade",
+    "description": "Oito hospedagens para descobrir seu próximo descanso, da Vila a novos cantos do litoral.",
+    "address": "Saquarema — RJ",
+    "status": "published"
+  },
+  {
+    "id": 6,
+    "name": "Eventos em Saquarema",
+    "category": "Eventos",
+    "district": "Toda a cidade",
+    "description": "Esporte, música, cultura e celebrações: descubra os principais eventos de Saquarema.",
+    "address": "Saquarema — RJ",
+    "status": "published"
+  }
+]

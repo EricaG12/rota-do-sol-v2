@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "editable": [
+    "name",
+    "phone"
+  ],
+  "roles": [
+    "tourist",
+    "merchant",
+    "moderator",
+    "administrator"
+  ],
+  "status": [
+    "active",
+    "disabled"
+  ],
+  "paths": [
+    "/api/me",
+    "/api/me/permissions",
+    "/api/me/terms",
+    "/api/contents",
+    "/api/moderation/status",
+    "/api/health",
+    "/api/health/ready",
+    "/api/auth/registration"
+  ],
+  "registration": "Explicit POST required in Sites; GET does not create profiles. FastAPI equivalent pending."
+}

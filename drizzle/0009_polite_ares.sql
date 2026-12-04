@@ -1,0 +1,1 @@
+ALTER TABLE `rota_registered_users` ADD `role_version` integer DEFAULT 1 NOT NULL;

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "roles": {
+    "tourist": {"label":"Turista","home":"/tourist.html"},
+    "merchant": {"label":"Comerciante","home":"/merchant.html"},
+    "moderator": {"label":"Moderador","home":"/moderator.html"},
+    "administrator": {"label":"Administrador","home":"/admin.html"}
+  },
+  "areas": {
+    "tourist": {"path":"/tourist.html","permission":"profile:read"},
+    "merchant": {"path":"/merchant.html","permission":"establishments:own"},
+    "moderator": {"path":"/moderator.html","permission":"establishments:review"},
+    "administrator": {"path":"/admin.html","permission":"platform:manage"}
+  },
+  "merchant_request": {"states":["pending","approved","rejected"],"approval_permission":"platform:manage"},
+  "paths":["/api/me/navigation","/api/me/merchant-request","/api/admin/overview","/api/admin/users","/api/admin/users/:id/role","/api/admin/merchant-requests","/api/admin/merchant-requests/:id/review","/api/admin/access-audit"],
+  "migration_note":"Contrato implementado no Worker. Rotas correspondentes FastAPI ainda pendentes."
+}

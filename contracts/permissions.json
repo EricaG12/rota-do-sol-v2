@@ -1,0 +1,26 @@
+{
+  "tourist": [
+    "profile:read",
+    "profile:write"
+  ],
+  "merchant": [
+    "profile:read",
+    "profile:write",
+    "establishments:own"
+  ],
+  "moderator": [
+    "profile:read",
+    "profile:write",
+    "moderation:read",
+    "establishments:review"
+  ],
+  "administrator": [
+    "profile:read",
+    "profile:write",
+    "moderation:read",
+    "contents:write",
+    "establishments:own",
+    "establishments:review",
+    "platform:manage"
+  ]
+}

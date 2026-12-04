@@ -1,0 +1,50 @@
+[
+  {
+    "src": "assets/photo-0.jpg",
+    "title": "Lagoa de Saquarema - panoramio.jpg",
+    "author": "coiote022",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lagoa_de_Saquarema_-_panoramio.jpg"
+  },
+  {
+    "src": "assets/photo-1.jpg",
+    "title": "SAQUAREMA 02.JPG",
+    "author": "JORGE PAQUETA",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SAQUAREMA_02.JPG"
+  },
+  {
+    "src": "assets/photo-2.jpg",
+    "title": "SAQUAREMA 05.JPG",
+    "author": "JORGE PAQUETA",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SAQUAREMA_05.JPG"
+  },
+  {
+    "src": "assets/photo-3.jpg",
+    "title": "SAQUAREMA 09.JPG",
+    "author": "JORGE PAQUETA",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SAQUAREMA_09.JPG"
+  },
+  {
+    "src": "assets/photo-4.jpg",
+    "title": "Saquarema rj brazil.JPG",
+    "author": "No machine-readable author provided. Villarinho assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Saquarema_rj_brazil.JPG"
+  },
+  {
+    "src": "assets/photo-5.jpg",
+    "title": "Um céu incrivel em Saquarema - RJ.jpg",
+    "author": "Marinelson Almeida Silva",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Um_c%C3%A9u_incrivel_em_Saquarema_-_RJ.jpg"
+  }
+]

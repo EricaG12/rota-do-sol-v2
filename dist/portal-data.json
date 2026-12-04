@@ -1,0 +1,305 @@
+{
+  "checked": "2026-10-13",
+  "events": [
+    {
+      "title": "Mar de Poesia",
+      "start": "2026-10-08",
+      "end": "2026-10-21",
+      "place": "Casa de Cultura Walmir Ayala",
+      "type": "Literatura",
+      "text": "Exposição literária anunciada para outubro. Consulte os horários de visitação.",
+      "url": "https://www.saquarema.rj.gov.br/exposicao-literaria-mar-de-poesia-chega-a-casa-de-cultura-walmir-ayala/"
+    },
+    {
+      "title": "Moda & Prosa Caipira · 13ª edição",
+      "start": "2026-10-22",
+      "end": "2026-10-22",
+      "place": "Casa do Criador · Sampaio Corrêa",
+      "type": "Cultura",
+      "text": "Das 18h às 22h, com entrada gratuita. Música, artesanato e produção local.",
+      "url": "https://www.saquarema.rj.gov.br/13a-edicao-da-moda-prosa-caipira-acontece-no-dia-22-de-outubro-em-saquarema/"
+    },
+    {
+      "title": "Encontro de Bandas",
+      "start": "2026-10-31",
+      "end": "2026-10-31",
+      "place": "Sampaio Corrêa · próximo ao campo sintético",
+      "type": "Música",
+      "text": "Anunciado a partir das 14h, aberto ao público.",
+      "url": "https://www.saquarema.rj.gov.br/encontro-de-bandas-de-saquarema-sera-realizado-no-dia-31-de-outubro-em-sampaio-correa/"
+    },
+    {
+      "title": "FLIS 2026",
+      "start": "2026-11-11",
+      "end": "2026-11-20",
+      "place": "Saquarema · confirmar espaços na programação",
+      "type": "Literatura",
+      "text": "Período anunciado no chamamento de escritores. Confira a programação completa com a Prefeitura.",
+      "url": "https://www.saquarema.rj.gov.br/prefeitura-convoca-escritores-locais-a-participar-da-flis-2026/"
+    },
+    {
+      "title": "Natal de Luz",
+      "start": null,
+      "end": null,
+      "place": "Saquarema · locais a confirmar",
+      "type": "Celebração",
+      "text": "Previsto para dezembro no calendário anual. Dias, horários e atrações a confirmar.",
+      "url": "https://www.saquarema.rj.gov.br/prefeitura-apresenta-o-calendario-oficial-de-eventos-para-2026/"
+    },
+    {
+      "title": "Saquarema Beer Fest · outubro",
+      "start": "2026-10-09",
+      "end": "2026-10-12",
+      "place": "Praça do Coração · Centro",
+      "type": "Gastronomia e música",
+      "text": "Programação anunciada para 9 a 12 de outubro, com entrada gratuita. Registro de agenda passada.",
+      "url": "https://www.saquarema.rj.gov.br/saquarema-beer-fest-promete-animar-a-cidade/"
+    }
+  ],
+  "news": [
+    {
+      "title": "Gravatá entra na lista do Bandeira Azul 2026/2027",
+      "date": "2026-10-08",
+      "type": "Meio ambiente",
+      "text": "Prefeitura anuncia o reconhecimento ambiental e ajustes prévios ao hasteamento.",
+      "url": "https://www.saquarema.rj.gov.br/praia-de-gravata-tem-qualidade-ambiental-reconhecida-e-vai-receber-bandeira-azul/"
+    },
+    {
+      "title": "Cultura rural ganha encontro em Sampaio Corrêa",
+      "date": "2026-10-13",
+      "type": "Cultura",
+      "text": "Divulgação da próxima edição da Moda & Prosa Caipira.",
+      "url": "https://www.saquarema.rj.gov.br/13a-edicao-da-moda-prosa-caipira-acontece-no-dia-22-de-outubro-em-saquarema/"
+    },
+    {
+      "title": "Bandas têm encontro anunciado para outubro",
+      "date": "2026-10-13",
+      "type": "Música",
+      "text": "Programação pública reúne bandas em Sampaio Corrêa.",
+      "url": "https://www.saquarema.rj.gov.br/encontro-de-bandas-de-saquarema-sera-realizado-no-dia-31-de-outubro-em-sampaio-correa/"
+    },
+    {
+      "title": "FLIS divulga participação de escritores locais",
+      "date": "2026-10-05",
+      "type": "Literatura",
+      "text": "Chamamento publicado apresenta o período de realização da feira em novembro. Inscrição citada na matéria já encerrada.",
+      "url": "https://www.saquarema.rj.gov.br/prefeitura-convoca-escritores-locais-a-participar-da-flis-2026/"
+    },
+    {
+      "title": "Casa de Cultura recebe exposição de poesia",
+      "date": "2026-10-06",
+      "type": "Arte",
+      "text": "Mostra Mar de Poesia foi anunciada para o período de 8 a 21 de outubro.",
+      "url": "https://www.saquarema.rj.gov.br/exposicao-literaria-mar-de-poesia-chega-a-casa-de-cultura-walmir-ayala/"
+    },
+    {
+      "title": "Calendário anual reúne esporte, cultura e turismo",
+      "date": "2026-01-28",
+      "type": "Planejamento",
+      "text": "Referência oficial para acompanhar o ano, com programação sujeita a mudanças.",
+      "url": "https://www.saquarema.rj.gov.br/prefeitura-apresenta-o-calendario-oficial-de-eventos-para-2026/"
+    }
+  ],
+  "links": [
+    [
+      "Turismo oficial",
+      "Atrativos, informações da cidade e sugestões da Prefeitura.",
+      "https://www.saquarema.rj.gov.br/turismo/"
+    ],
+    [
+      "Agências e atividades",
+      "Lista oficial de receptivo local em PDF (publicação de 2024). Confirme contatos e disponibilidade.",
+      "https://www.saquarema.rj.gov.br/wp-content/uploads/2024/01/Agencias-de-Receptivo-Local-e-Atividades.pdf"
+    ],
+    [
+      "Hospedagens e guias · Cadastur",
+      "Consulte prestadores cadastrados e filtre pelo destino.",
+      "https://cadastur.turismo.gov.br/"
+    ],
+    [
+      "Restaurantes da cidade",
+      "Lista municipal em PDF (2023). Confirme funcionamento e contatos.",
+      "https://www.saquarema.rj.gov.br/wp-content/uploads/2023/07/CADASTRO-RESTAURANTES.pdf"
+    ],
+    [
+      "Orientação para ônibus e vans",
+      "Consulte a página municipal de taxa de turismo antes de organizar seu grupo.",
+      "https://www.saquarema.rj.gov.br/pagamento-da-taxa-de-turismo/"
+    ],
+    [
+      "Telefones úteis",
+      "Contatos oficiais de serviços e atendimento.",
+      "https://www.saquarema.rj.gov.br/telefones-uteis/"
+    ],
+    [
+      "Cultura de Saquarema",
+      "Acesse os equipamentos e programas culturais.",
+      "https://www.saquarema.rj.gov.br/cultura/"
+    ],
+    [
+      "Notícias oficiais",
+      "Acompanhe novas publicações direto na Prefeitura.",
+      "https://www.saquarema.rj.gov.br/noticias/"
+    ],
+    [
+      "Calendário de eventos 2026",
+      "Consulte a referência oficial do ano.",
+      "https://www.saquarema.rj.gov.br/prefeitura-apresenta-o-calendario-oficial-de-eventos-para-2026/"
+    ]
+  ],
+  "routes": [
+    {
+      "title": "Um dia entre história e mar",
+      "days": 1,
+      "tag": "Clássico",
+      "text": "Uma primeira visita ao Centro, à orla e a Itaúna.",
+      "steps": [
+        [
+          "Manhã",
+          "Praça do Canhão e Igreja de Nossa Senhora de Nazareth.",
+          "Praça do Canhão Saquarema"
+        ],
+        [
+          "Almoço",
+          "Pausa na Vila, com restaurante escolhido pelo visitante.",
+          "Restaurantes Centro Saquarema"
+        ],
+        [
+          "Tarde",
+          "Conhecer a orla de Itaúna, respeitando condições do mar.",
+          "Praia de Itaúna Saquarema"
+        ],
+        [
+          "Fim do dia",
+          "Passeio pela orla da Lagoa de Saquarema.",
+          "Lagoa de Saquarema"
+        ]
+      ]
+    },
+    {
+      "title": "Dois dias no ritmo da cidade",
+      "days": 2,
+      "tag": "Fim de semana",
+      "text": "Combine um dia de Centro e Itaúna com cultura e novos cenários.",
+      "steps": [
+        [
+          "Dia 1 · manhã",
+          "Centro e Igreja de Nossa Senhora de Nazareth.",
+          "Igreja Nossa Senhora de Nazareth Saquarema"
+        ],
+        [
+          "Dia 1 · tarde",
+          "Orla de Itaúna e descanso.",
+          "Praia de Itaúna Saquarema"
+        ],
+        [
+          "Dia 2 · manhã",
+          "Casa de Cultura Walmir Ayala, conforme horário e programação.",
+          "Casa de Cultura Walmir Ayala Saquarema"
+        ],
+        [
+          "Dia 2 · tarde",
+          "Praia da Vila e passeio na orla da Lagoa.",
+          "Praia da Vila Saquarema"
+        ]
+      ]
+    },
+    {
+      "title": "Três dias para descobrir mais",
+      "days": 3,
+      "tag": "Viagem completa",
+      "text": "Uma proposta flexível para conhecer o destino sem concentrar tudo em um dia.",
+      "steps": [
+        [
+          "Dia 1",
+          "Centro, patrimônio e Praia da Vila.",
+          "Praia da Vila Saquarema"
+        ],
+        [
+          "Dia 2",
+          "Itaúna, gastronomia e Lagoa de Saquarema.",
+          "Praia de Itaúna Saquarema"
+        ],
+        [
+          "Dia 3",
+          "Jaconé ou atividade com receptivo local, conforme disponibilidade.",
+          "Jaconé Saquarema"
+        ]
+      ]
+    },
+    {
+      "title": "Cultura para dias de chuva",
+      "days": 1,
+      "tag": "Cultural",
+      "text": "Troque a areia por uma programação cultural, com visitas confirmadas antes da saída.",
+      "steps": [
+        [
+          "Primeira parada",
+          "Casa de Cultura Walmir Ayala, conforme programação.",
+          "Casa de Cultura Walmir Ayala Saquarema"
+        ],
+        [
+          "Segunda parada",
+          "Teatro Mário Lago: consultar sessões e ingressos.",
+          "Teatro Mário Lago Saquarema"
+        ],
+        [
+          "Pausa",
+          "Gastronomia local na Vila ou em Itaúna.",
+          "Restaurantes Saquarema"
+        ]
+      ]
+    },
+    {
+      "title": "Bate-volta em excursão",
+      "days": 1,
+      "tag": "Excursão",
+      "text": "Base de roteiro para grupos. Transporte, guia e alimentação devem ser combinados com prestadores.",
+      "steps": [
+        [
+          "Chegada",
+          "Ponto de encontro previamente combinado com o motorista e guia.",
+          "Centro Saquarema"
+        ],
+        [
+          "Manhã",
+          "Passeio cultural no Centro; avaliar mobilidade e acesso à igreja.",
+          "Igreja Nossa Senhora de Nazareth Saquarema"
+        ],
+        [
+          "Almoço",
+          "Restaurante com capacidade para o grupo, reservado diretamente.",
+          "Restaurantes Saquarema"
+        ],
+        [
+          "Tarde",
+          "Orla de Itaúna e retorno no horário acordado.",
+          "Praia de Itaúna Saquarema"
+        ]
+      ]
+    },
+    {
+      "title": "Natureza com acompanhamento",
+      "days": 1,
+      "tag": "Natureza",
+      "text": "Planeje com receptivo local e confirme acesso, clima, transporte e condições das atividades.",
+      "steps": [
+        [
+          "Antes de viajar",
+          "Escolha guia ou agência no diretório oficial e combine a atividade.",
+          "Saquarema RJ"
+        ],
+        [
+          "Passeio",
+          "Lagoa de Jacarepiá ou Serra do Mato Grosso: atividade sob orientação local.",
+          "Lagoa de Jacarepiá Saquarema"
+        ],
+        [
+          "Retorno",
+          "Pausa e retorno conforme as condições e o plano do guia.",
+          "Saquarema RJ"
+        ]
+      ]
+    }
+  ]
+}

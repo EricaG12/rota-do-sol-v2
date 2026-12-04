@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rota do Sol | Descubra Saquarema</title>
+    <meta
+      name="description"
+      content="Explore praias, cultura e experiências em uma demonstração do Rota do Sol."
+    />
+    <link rel="stylesheet" href="style.css?v=ui2" />
+    <link rel="stylesheet" href="beaches.css?v=1" />
+    <link rel="stylesheet" href="surf.css?v=1" />
+    <link rel="stylesheet" href="events.css?v=2" />
+    <link rel="stylesheet" href="religious.css?v=1" />
+    <link rel="stylesheet" href="food.css?v=4" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&amp;display=swap"
+    />
+    <link rel="stylesheet" href="preferences.css?v=2" />
+    <script src="preferences-init.js?v=1"></script>
+    <link rel="stylesheet" href="stays.css?v=1" />
+  </head>
+  <body>
+    <header>
+      <a
+        class="brand brand-logo"
+        href="#inicio"
+        aria-label="Rota do Sol — Saquarema, início"
+        ><img
+          src="assets/rota-do-sol-logo-3.png"
+          alt="Rota do Sol — Saquarema"
+          width="1968"
+          height="784"
+          fetchpriority="high"
+      /></a>
+      <nav>
+        <a href="#explorar">Explorar</a><a href="#eventos">Eventos</a
+        ><a href="#roteiros">Roteiros</a><a href="#noticias">Notícias</a
+        ><a href="#galeria">Fotos</a><a href="#servicos">Planeje</a>
+      </nav>
+      <div class="header-controls">
+        <div
+          class="language-switch"
+          role="group"
+          aria-label="Idioma / Language"
+        >
+          <button type="button" data-language="pt" aria-pressed="true">
+            PT</button
+          ><button type="button" data-language="en" aria-pressed="false">
+            EN
+          </button>
+        </div>
+        <button
+          type="button"
+          id="themeToggle"
+          class="theme-toggle"
+          aria-label="Ativar tema escuro"
+          aria-pressed="false"
+        >
+          ☾</button
+        ><a class="outline" href="account.html" id="accountLink"
+          >Entrar / Sair</a
+        ><button
+          class="outline"
+          id="manage"
+          disabled
+          aria-label="Área de gestão"
+        >
+          Área de gestão ↗
+        </button>
+      </div>
+    </header>
+    <nav class="mobile-links">
+      <a href="#explorar">Explorar</a><a href="#eventos">Agenda</a
+      ><a href="#roteiros">Roteiros</a><a href="#noticias">Notícias</a
+      ><a href="#galeria">Fotos</a><a href="#servicos">Planeje</a>
+    </nav>
+    <main>
+      <section class="hero" id="inicio">
+        <div class="landscape" aria-hidden="true">
+          <div class="orb"></div>
+          <div class="island"></div>
+          <div class="sea"></div>
+          <div class="shore"></div>
+        </div>
+        <div class="hero-content">
+          <div class="eyebrow">ENTRE O MAR E NOVAS HISTÓRIAS</div>
+          <h1>O seu próximo destino<br />é <em>Saquarema.</em></h1>
+          <p>
+            Um lugar para sentir o sol, descobrir caminhos<br />e se conectar
+            com o que é daqui.
+          </p>
+          <a class="primary" href="#explorar"
+            >Comece a explorar <span>↗</span></a
+          >
+        </div>
+        <div class="hero-bottom">
+          <span>22°55′ S · 42°30′ O</span
+          ><span>Praias. Cultura. Sabores. Encontros.</span
+          ><span>↓ DESCUBRA MAIS</span>
+        </div>
+      </section>
+      <section class="explore" id="explorar">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">CADA CAMINHO, UMA DESCOBERTA</div>
+            <h2>Saquarema do seu jeito.</h2>
+          </div>
+          <p>Encontre o que combina com você.<br />O resto, deixe acontecer.</p>
+        </div>
+        <div class="searchbar">
+          <span>⌕</span
+          ><input
+            id="search"
+            placeholder="O que você quer descobrir?"
+            aria-label="Buscar conteúdos"
+          /><select id="district" aria-label="Filtrar por região">
+            <option value="">Todas as regiões</option>
+            <option>Itaúna</option>
+            <option>Centro</option>
+            <option>Jaconé</option>
+            <option>Bacaxá</option></select
+          ><button class="primary" id="searchButton">Buscar ↗</button>
+        </div>
+        <div class="filters" id="filters"></div>
+        <div class="results-head">
+          <span id="count"></span
+          ><label
+            >Ordenar
+            <select id="sort">
+              <option value="featured">Destaques</option>
+              <option value="name">Nome A–Z</option>
+            </select></label
+          >
+        </div>
+        <div class="cards" id="cards"></div>
+        <div id="empty" hidden class="empty">
+          Nenhum resultado encontrado. Tente outra busca ou categoria.<br /><button
+            id="reset"
+            class="outline"
+          >
+            Limpar filtros
+          </button>
+        </div>
+      </section>
+      <section class="portal-section agenda-section" id="eventos">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">A CIDADE TEM SEMPRE UMA NOVA HISTÓRIA</div>
+            <h2>Agenda de Saquarema.</h2>
+          </div>
+          <a
+            class="outline"
+            target="_blank"
+            rel="noopener"
+            href="https://www.saquarema.rj.gov.br/prefeitura-apresenta-o-calendario-oficial-de-eventos-para-2026/"
+            >Calendário oficial ↗</a
+          >
+        </div>
+        <p class="updated">
+          Fontes consultadas em 13/10/2026 · Programações podem mudar. Confirme
+          no organizador.
+        </p>
+        <div class="filters" id="eventFilters"></div>
+        <div class="portal-grid" id="eventCards"></div>
+      </section>
+      <section class="portal-section routes-section" id="roteiros">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">MENOS IMPROVISO. MAIS DESCOBERTAS.</div>
+            <h2>Sua viagem começa aqui.</h2>
+          </div>
+          <p>
+            Do bate-volta ao fim de semana.<br />Escolha o ritmo da sua viagem.
+          </p>
+        </div>
+        <div class="filters" id="routeFilters"></div>
+        <div class="portal-grid" id="routeCards"></div>
+        <div class="planner">
+          <div>
+            <div class="eyebrow">PARA QUEM VIAJA EM GRUPO</div>
+            <h3>Planeje sua excursão.</h3>
+            <p>
+              Monte uma base de organização e leve o plano para seu guia ou
+              agência.
+            </p>
+          </div>
+          <form id="tripForm">
+            <label
+              >Tipo de viagem<select name="type">
+                <option value="1">Bate-volta · 1 dia</option>
+                <option value="2">Fim de semana · 2 dias</option>
+                <option value="3">Estadia · 3 dias</option>
+              </select></label
+            ><label
+              >Participantes<input
+                name="people"
+                type="number"
+                min="1"
+                max="1000"
+                value="20"
+                required /></label
+            ><label
+              >Data desejada<input name="date" type="date" required /></label
+            ><button class="primary">Gerar plano de grupo ↗</button>
+          </form>
+          <div id="tripResult" hidden></div>
+        </div>
+      </section>
+      <section class="portal-section" id="noticias">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">FIQUE POR DENTRO DO DESTINO</div>
+            <h2>Saquarema em notícia.</h2>
+          </div>
+          <a
+            class="outline"
+            href="https://www.saquarema.rj.gov.br/noticias/"
+            target="_blank"
+            rel="noopener"
+            >Todas as notícias ↗</a
+          >
+        </div>
+        <p class="updated">
+          Seleção editorial de publicações oficiais · Atualizada em 13/10/2026,
+          sem atualização automática.
+        </p>
+        <div class="portal-grid" id="newsCards"></div>
+      </section>
+      <section class="portal-section gallery-section" id="galeria">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">UM DESTINO, MUITOS OLHARES</div>
+            <h2>Saquarema em imagens.</h2>
+          </div>
+          <p>
+            Fotografias reais da cidade.<br />Toque para ampliar e ver os
+            créditos.
+          </p>
+        </div>
+        <div class="photo-grid" id="photoGrid"></div>
+        <p class="updated">
+          Acervo histórico do Wikimedia Commons. As fotos não representam as
+          condições atuais dos locais.
+        </p>
+      </section>
+      <section class="portal-section" id="servicos">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">INFORMAÇÃO PARA VIAJAR MELHOR</div>
+            <h2>Seu guia de apoio.</h2>
+          </div>
+        </div>
+        <div class="portal-grid" id="usefulLinks"></div>
+        <div class="travel-notes">
+          <article>
+            <h3>Como chegar</h3>
+            <p>
+              Use o mapa para planejar o trajeto a partir da sua cidade. Para
+              ônibus, horários e compra, confirme diretamente com o operador.
+            </p>
+            <a
+              class="outline"
+              href="https://www.google.com/maps/dir/?api=1&destination=Saquarema%2C+RJ"
+              target="_blank"
+              rel="noopener"
+              >Traçar caminho até Saquarema ↗</a
+            >
+          </article>
+          <article>
+            <h3>Antes de sair</h3>
+            <p>
+              Confirme hospedagem, acesso aos atrativos, previsão do tempo e
+              condições do mar. Leve água e proteção solar. Para atividades
+              guiadas, combine disponibilidade e condições com o prestador.
+            </p>
+            <a
+              class="outline"
+              href="https://www.saquarema.rj.gov.br/turismo/"
+              target="_blank"
+              rel="noopener"
+              >Orientações do turismo ↗</a
+            >
+          </article>
+          <article>
+            <h3>Atendimento ao turista</h3>
+            <p>
+              Centro de Atendimento ao Turista, conforme contato publicado pela
+              Prefeitura.
+            </p>
+            <a class="primary" href="tel:+5522999844441"
+              >Ligar · (22) 99984-4441</a
+            >
+            <p class="updated">Emergências: Polícia 190 · Bombeiros 193.</p>
+          </article>
+        </div>
+      </section>
+      <section id="sobre" class="about">
+        <div class="eyebrow">TECNOLOGIA QUE APROXIMA</div>
+        <h2>Feito para descobrir.<br />Pensado para conectar.</h2>
+        <p>
+          O Rota do Sol é um projeto acadêmico de Engenharia de Software que
+          conecta informações turísticas, cultura e economia local em Saquarema.
+        </p>
+        <div class="notice">
+          Guia em desenvolvimento · Agenda e notícias com links oficiais;
+          roteiros e seleções de estabelecimentos são sugestões editoriais.
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="#inicio">☀ rota do sol</a
+      ><span>Saquarema, um caminho de cada vez.</span
+      ><span>Projeto extensionista · Demonstração</span>
+    </footer>
+    <dialog id="detail">
+      <button class="close" aria-label="Fechar">×</button>
+      <div id="detailContent"></div>
+    </dialog>
+    <dialog id="admin">
+      <button class="close" aria-label="Fechar">×</button>
+      <div class="eyebrow">ROTA DO SOL · GESTÃO</div>
+      <h2>Conteúdos da cidade</h2>
+      <p class="notice">
+        Gestão do catálogo genérico. Requer FastAPI, conta autenticada e
+        permissão administrativa.
+      </p>
+      <div id="adminList"></div>
+      <h3 id="formTitle">Adicionar conteúdo</h3>
+      <form id="contentForm">
+        <input type="hidden" name="id" /><label
+          >Nome<input name="name" required maxlength="100"
+        /></label>
+        <div class="form-grid">
+          <label
+            >Categoria<select name="category">
+              <option>Praias</option>
+              <option>Atrativos</option>
+              <option>Gastronomia</option>
+              <option>Hospedagem</option>
+              <option>Eventos</option>
+            </select></label
+          ><label
+            >Região<select name="district">
+              <option>Itaúna</option>
+              <option>Centro</option>
+              <option>Jaconé</option>
+              <option>Bacaxá</option>
+            </select></label
+          >
+        </div>
+        <label
+          >Descrição<textarea
+            name="description"
+            required
+            maxlength="2000"
+          ></textarea></label
+        ><label
+          >Endereço ou referência<input
+            name="address"
+            required
+            maxlength="200" /></label
+        ><label
+          >Status<select name="status">
+            <option value="published">Publicado</option>
+            <option value="pending">Pendente</option>
+          </select></label
+        >
+        <div class="actions">
+          <button class="primary" type="submit">Salvar conteúdo</button
+          ><button class="outline" type="button" id="cancelEdit">
+            Cancelar edição
+          </button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <dialog id="portalDetail">
+      <button class="close" aria-label="Fechar">×</button>
+      <div id="portalDetailContent"></div>
+    </dialog>
+    <dialog id="beachesDialog" aria-labelledby="beachesTitle">
+      <header class="beaches-heading">
+        <h2 id="beachesTitle">Praias de Saquarema</h2>
+        <p>Seis paisagens para conhecer, começando por Itaúna.</p>
+        <button class="beaches-close" type="button" aria-label="Fechar praias">
+          ×
+        </button>
+      </header>
+      <div id="beachesContent"></div>
+    </dialog>
+    <dialog id="surfDialog" aria-labelledby="surfTitle">
+      <header class="surf-heading">
+        <h2 id="surfTitle">Área do Surfista</h2>
+        <p>Ondas, vento, maré e tempo para planejar sua sessão.</p>
+        <button
+          type="button"
+          class="surf-close"
+          aria-label="Fechar Área do Surfista"
+        >
+          ×
+        </button>
+      </header>
+      <div id="surfBody">
+        <button
+          type="button"
+          id="surfExpandPhoto"
+          aria-expanded="false"
+          aria-label="Ampliar ou reduzir foto do surfe"
+        >
+          <img id="surfMainPhoto" alt="Surfe em Saquarema" />
+        </button>
+        <p id="surfPhotoCaption"></p>
+        <div id="surfPhotoThumbs"></div>
+        <div class="surf-controls">
+          <label
+            >Pico de referência<select id="surfSpot">
+              <option value="itauna">Itaúna</option>
+              <option value="vila">Praia da Vila</option>
+            </select></label
+          ><button type="button" class="primary" id="surfRefresh">
+            Atualizar ↻
+          </button>
+        </div>
+        <p id="surfStatus" role="status" aria-live="polite"></p>
+        <div id="surfForecast"></div>
+        <div class="surf-notes">
+          <p>
+            Previsão por modelos, sem sensor ou câmera ao vivo. A altura
+            significativa no mar não é o tamanho exato da onda quebrando na
+            praia. Pontos próximos podem compartilhar a mesma célula de
+            previsão.
+          </p>
+          <p>
+            <strong>Fontes das previsões</strong><br />Ondas, swell, nível do
+            mar e temperatura da água:
+            <a
+              href="https://open-meteo.com/en/docs/marine-weather-api"
+              target="_blank"
+              rel="noopener"
+              >Open-Meteo Marine ↗</a
+            >.<br />Vento, rajadas, temperatura do ar e chuva:
+            <a
+              href="https://open-meteo.com/en/docs"
+              target="_blank"
+              rel="noopener"
+              >Open-Meteo Weather ↗</a
+            >.
+          </p>
+          <p>
+            Horário da última consulta e horário previsto exibidos acima, no
+            fuso de Saquarema (Brasília). Observe as condições e a sinalização
+            locais.
+          </p>
+          <p>
+            Fotos de acervo selecionadas e enviadas pela equipe Rota do Sol.
+          </p>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="cityEventsDialog" aria-labelledby="cityEventsTitle">
+      <header class="city-events-heading">
+        <h2 id="cityEventsTitle">Eventos em Saquarema</h2>
+        <p>Esporte, música, cultura e encontros para viver a cidade.</p>
+        <button
+          type="button"
+          class="city-events-close"
+          aria-label="Fechar eventos"
+        >
+          ×
+        </button>
+      </header>
+      <div class="city-events-content">
+        <div class="city-events-controls">
+          <label
+            >Período<select id="cityEventsState">
+              <option value="">Todos os eventos</option>
+              <option value="next">Próximos e em andamento</option>
+              <option value="pending">A confirmar</option>
+              <option value="past">Edições passadas</option>
+            </select></label
+          ><label
+            >Categoria<select id="cityEventsCategory">
+              <option value="">Todas as categorias</option>
+              <option>Esportes</option>
+              <option>Música</option>
+              <option>Cultura</option>
+              <option>Gastronomia</option>
+              <option>Religião</option>
+              <option>Celebrações</option>
+            </select></label
+          >
+        </div>
+        <p id="cityEventsCount" role="status" aria-live="polite"></p>
+        <div id="cityEventsList"></div>
+        <p class="city-events-footnote">
+          Curadoria Rota do Sol · Fontes oficiais consultadas em 17/10/2026.
+          Datas, locais e atrações podem mudar. Confira a publicação de cada
+          edição antes de viajar. Eventos sem datas confirmadas ficam em “A
+          confirmar”. Imagens de edições anteriores são ilustrativas do evento.
+        </p>
+      </div>
+    </dialog>
+    <dialog id="religiousDialog" aria-labelledby="religiousTitle">
+      <header class="religious-heading">
+        <h2 id="religiousTitle">Turismo Religioso</h2>
+        <p>História, paisagens e devoção em seis lugares de Saquarema.</p>
+        <button
+          type="button"
+          class="religious-close"
+          aria-label="Fechar Turismo Religioso"
+        >
+          ×
+        </button>
+      </header>
+      <div class="religious-content">
+        <section class="religious-route">
+          <h3>Uma ideia de passeio</h3>
+          <p>
+            Comece pelo conjunto da matriz e da Gruta de Lourdes. Em outra
+            parada na região, conheça a Capela de São Pedro, na Praça dos
+            Pescadores. Reserve deslocamentos separados para Bacaxá, Sampaio
+            Corrêa e Mombaça, confirmando acesso e abertura.
+          </p>
+        </section>
+        <div id="religiousList"></div>
+        <p class="religious-footnote">
+          Seleção inicial Rota do Sol · Pesquisa em 19/10/2026. Respeite
+          celebrações e orientações de cada comunidade. Horários, acessibilidade
+          e abertura devem ser confirmados antes da visita. Fotografias de
+          referência; créditos e pendências em “Saiba mais”.
+        </p>
+      </div>
+    </dialog>
+    <dialog id="foodDialog" aria-labelledby="foodTitle">
+      <header class="food-heading">
+        <h2 id="foodTitle">Gastronomia em Saquarema</h2>
+        <p>Oito escolhas para descobrir sabores em diferentes regiões.</p>
+        <button
+          class="food-close"
+          type="button"
+          aria-label="Fechar gastronomia"
+        >
+          ×
+        </button>
+      </header>
+      <div class="food-content">
+        <section class="food-directory">
+          <h3>Mais opções pela cidade</h3>
+          <p>
+            Além da seleção Rota do Sol, consulte o cadastro de restaurantes
+            disponibilizado pela Prefeitura.
+          </p>
+          <a
+            class="outline"
+            href="https://www.saquarema.rj.gov.br/wp-content/uploads/2023/07/CADASTRO-RESTAURANTES.pdf"
+            target="_blank"
+            rel="noopener"
+            >Consultar cadastro da Prefeitura ↗</a
+          >
+          <p class="food-footnote">
+            Arquivo disponibilizado em 2023. Contatos, endereços e funcionamento
+            precisam ser confirmados.
+          </p>
+        </section>
+        <label
+          >Escolha uma região<select id="foodRegion">
+            <option value="">Todas as regiões</option>
+            <option>Itaúna</option>
+            <option>Centro / Vila</option>
+            <option>Bacaxá</option>
+            <option>Jaconé</option>
+            <option>Vilatur</option>
+            <option>Sampaio Corrêa / Rio Mole</option>
+            <option>Mombaça</option>
+            <option>Jardim</option>
+          </select></label
+        >
+        <p id="foodCount" role="status" aria-live="polite"></p>
+        <div id="foodList"></div>
+        <p class="food-footnote">
+          Curadoria Rota do Sol · Pesquisa em 19/10/2026. Seleção editorial, sem
+          ranking ou parceria comercial presumida. Fotos de referência podem
+          mostrar configurações anteriores dos estabelecimentos. Confirme
+          informações antes da visita.
+        </p>
+      </div>
+    </dialog>
+    <dialog id="stayDialog" aria-labelledby="stayTitle">
+      <header class="stay-heading">
+        <h2 id="stayTitle">Onde ficar em Saquarema</h2>
+        <p>Oito hospedagens para encontrar seu lugar na cidade.</p>
+        <button
+          class="stay-close"
+          type="button"
+          aria-label="Fechar hospedagens"
+        >
+          ×
+        </button>
+      </header>
+      <div class="stay-content">
+        <label
+          >Escolha uma região<select id="stayRegion">
+            <option value="">Todas as regiões</option>
+            <option>Itaúna</option>
+            <option>Centro / Vila</option>
+            <option>Boqueirão</option>
+            <option>Barra Nova</option>
+            <option>Jaconé</option>
+            <option>Vilatur</option>
+          </select></label
+        >
+        <p id="stayCount" role="status" aria-live="polite"></p>
+        <div id="stayList"></div>
+        <section class="stay-booking">
+          <h3>Confira hospedagens em Saquarema</h3>
+          <p>Compare opções, preços e disponibilidade nas plataformas:</p>
+          <div class="stay-actions">
+            <a
+              class="outline"
+              href="https://www.booking.com/city/br/saquarema.pt-br.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Booking.com ↗</a
+            ><a
+              class="outline"
+              href="https://www.airbnb.com.br/saquarema-brazil/stays"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Airbnb ↗</a
+            ><a
+              class="outline"
+              href="https://www.expedia.com.br/Todos-Saquarema-Hoteis.d6126426.Guia-de-Viagem-Todos-os-Hoteis-em-Cidade"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Expedia ↗</a
+            >
+          </div>
+        </section>
+        <p class="stay-footnote">
+          Seleção Rota do Sol, sem ranking. Imagens selecionadas e fornecidas
+          pela equipe. Confirme comodidades, localização, tarifas e
+          disponibilidade diretamente com a hospedagem. Contatos e reservas são
+          feitos nos canais externos.
+        </p>
+      </div>
+    </dialog>
+    <script src="app.js?v=ui2"></script>
+    <script src="beaches-data.js?v=2"></script>
+    <script src="beaches.js?v=2"></script>
+    <script src="portal.js"></script>
+    <script src="surf-photos.js?v=1"></script>
+    <script src="surf.js?v=ui2"></script>
+    <script src="events-data.js?v=1"></script>
+    <script src="events.js?v=1"></script>
+    <script src="religious-data.js?v=3"></script>
+    <script src="religious.js?v=2"></script>
+    <script src="food-data.js?v=5"></script>
+    <script src="food.js?v=5"></script>
+    <script src="stays-data.js?v=1"></script>
+    <script src="stays.js?v=1"></script>
+    <script src="i18n-en.js?v=1"></script>
+    <script src="preferences.js?v=1"></script>
+  </body>
+</html>
